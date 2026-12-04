@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://u888.imb.br/sitemap.xml
+Sitemap: https://u888digital.com/sitemap.xml
